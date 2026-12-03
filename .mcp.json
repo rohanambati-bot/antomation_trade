@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "alpaca": {
+      "type": "stdio",
+      "command": "/bin/sh",
+      "args": ["/Users/rohanambati/Projects/trading automation /.claude/alpaca-mcp.sh"]
+    }
+  }
+}

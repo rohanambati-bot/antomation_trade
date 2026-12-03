@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Claude Code session state
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# Local trading data written by the skills (orders, state, personal config)
+trader/
